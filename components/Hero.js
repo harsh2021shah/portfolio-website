@@ -3,7 +3,6 @@ import BookButton from "@/components/BookButton";
 import Icon from "@/components/Icon";
 import { stats } from "@/lib/content";
 import { site } from "@/lib/site";
-import Link from "next/link";
 
 const Hero = () => (
   <section id="home" className="main-hero-area pt-150 pb-80 rel z-1">
@@ -16,14 +15,15 @@ const Hero = () => (
               <b>{site.name}</b> I help you build digital products
             </h1>
             <p>
-              I have worked on web apps, AI tools and games with ZonuLabs. Bring
-              me your idea and I can help you plan, build and launch it.
+              I am the founder of ZonuLabs, where we build web apps, AI tools
+              and games. Bring me your idea and I can help you plan, build and
+              launch it.
             </p>
             <div className="hero-btns">
               <BookButton />
-              <Link className="read-more" href="/about/#resume">
-                View Resume <Icon name="angle-right" />
-              </Link>
+              <a className="read-more" href={site.resumeUrl} download>
+                Download CV <Icon name="download" />
+              </a>
             </div>
           </div>
         </div>

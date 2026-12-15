@@ -24,8 +24,11 @@ Open http://localhost:3000. To create the static files in `out/`, run `npm run b
 | Style changes | `app/globals.css` |
 | Theme styles | `styles/theme.css` |
 | Photo and screenshots | `public/images/` |
+| Resume download | `public/harsh-shah-resume.pdf` |
 
 To add a project, add an entry to `projects` in `lib/content.js` and a 1280 x 800 screenshot to `public/images/projects/`. Its page is created on the next build.
+
+**Resume:** to update it, replace the PDF and keep the same file name. Anyone can download it, so leave out private contact details.
 
 **Booking:** set `calendlyUrl` in `lib/site.js`. Until then, the "Book a Call" buttons open the contact page.
 

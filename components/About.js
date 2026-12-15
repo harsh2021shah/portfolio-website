@@ -21,6 +21,10 @@ const About = () => (
                   the business side and the technical side of getting a product
                   in front of people.
                 </p>
+                <p>
+                  I am also the founder of ZonuLabs, the company behind CVLift,
+                  SocietalPro, ZONU! and BuildWithout.
+                </p>
               </div>
               <ul className="list-style-one two-column wow fadeInUp delay-0-2s">
                 <li>Web Apps &amp; AI Tools</li>

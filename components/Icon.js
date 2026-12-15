@@ -3,6 +3,7 @@ const paths = {
   "arrow-right": <path d="M4 12h16m-7-7 7 7-7 7" />,
   "arrow-up": <path d="M12 20V4m-7 7 7-7 7 7" />,
   asterisk: <path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19" strokeWidth="3" />,
+  download: <path d="M12 4v11m-5-5 5 5 5-5M5 20h14" />,
   envelope: <path d="M3 5h18v14H3zm0 1 9 7 9-7" />,
   linkedin: <path d="M5 10v9M5 5v.01M10 19v-9m0 4c0-2.5 1.5-4 4-4s4 1.5 4 4v5" />,
   pin: (

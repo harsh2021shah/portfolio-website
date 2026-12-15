@@ -13,7 +13,7 @@ const Projects = () => (
       <div className="section-title text-center mb-60 wow fadeInUp delay-0-2s">
         <span className="sub-title mb-15">ZonuLabs Products</span>
         <h2>
-          Projects I Have <span>Worked On</span>
+          Products From <span>My Company</span>
         </h2>
       </div>
       {projects.map((project, i) => {

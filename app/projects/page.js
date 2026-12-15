@@ -12,7 +12,7 @@ import Link from "next/link";
 export const metadata = {
   title: "Projects",
   description:
-    "CVLift, SocietalPro, ZONU! and BuildWithout: ZonuLabs products Harsh Shah has worked on.",
+    "CVLift, SocietalPro, ZONU! and BuildWithout: products from ZonuLabs, the company Harsh Shah founded.",
 };
 
 export default function ProjectsPage() {

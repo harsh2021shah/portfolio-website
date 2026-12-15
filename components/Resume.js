@@ -1,6 +1,7 @@
 import BgLines from "@/components/BgLines";
 import Icon from "@/components/Icon";
 import { certificates, education, experience } from "@/lib/content";
+import { site } from "@/lib/site";
 
 const Entry = ({ years, title, place, text }) => (
   <div className="col-xl-5 col-md-6">
@@ -43,6 +44,9 @@ const Resume = ({ full = false }) => (
             <h2>
               Where I Have <span>Worked</span>
             </h2>
+            <a className="theme-btn mt-30" href={site.resumeUrl} download>
+              Download CV <Icon name="download" />
+            </a>
           </div>
           <Group>
             {experience.map(({ years, role, company, text }) => (
