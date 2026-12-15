@@ -1,0 +1,206 @@
+/* Additions to styles/theme.css. Keep the theme file as it is and override here. */
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+/* The theme removes focus outlines, which keyboard users need. */
+:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: fixed;
+  left: 15px;
+  top: -80px;
+  z-index: 10000;
+  padding: 8px 20px;
+  color: var(--black-color);
+  background: var(--primary-color);
+}
+.skip-link:focus {
+  top: 15px;
+  color: var(--black-color);
+}
+
+/* Icons */
+.icon-svg {
+  display: inline-block;
+}
+.icon-svg svg,
+.brand-icon {
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+}
+.skill-item .brand-icon {
+  width: 40px;
+  height: 40px;
+  color: white;
+}
+.list-style-one li:before,
+.list-style-two li:before {
+  content: "✓";
+  font-weight: 700;
+}
+
+.list-style-one.two-column li {
+  margin-bottom: 20px;
+}
+.widget_contact_info li {
+  align-items: center;
+}
+.widget_contact_info .icon-svg {
+  margin-top: 0;
+}
+
+/* Logo */
+.logo-text {
+  color: white;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  font-family: var(--font-dm_sans);
+}
+.logo-text .icon-svg {
+  color: var(--primary-color);
+  margin-right: 4px;
+}
+
+/* Header */
+.main-menu .navbar-collapse li.current > a {
+  color: var(--primary-color);
+}
+
+/* Text blocks */
+.hero-content h1 b {
+  display: block;
+}
+.about-btn.btn-two {
+  padding: 10px 25px;
+}
+.service-item .number {
+  min-width: 35px;
+}
+
+.pd-info-item a {
+  color: var(--black-color);
+  text-decoration: underline;
+}
+
+/* Images */
+img {
+  height: auto;
+}
+.portrait-card {
+  overflow: hidden;
+  padding-top: 40px;
+  border-radius: 20px;
+  background: var(--primary-color);
+}
+.portrait-card img {
+  display: block;
+  width: 100%;
+}
+.project-image img,
+.projects-details-image img,
+.what-i-do-images img,
+.faq-image-part img {
+  width: 100%;
+  border-radius: 15px;
+}
+.project-item.style-two .project-image::before {
+  border-radius: 15px;
+}
+.project-item.style-two .project-image .details-btn:focus-visible {
+  opacity: 1;
+}
+
+/* FAQ, built on <details> */
+summary.accordion-button {
+  cursor: pointer;
+  list-style: none;
+}
+summary.accordion-button::-webkit-details-marker {
+  display: none;
+}
+
+.accordion-item .accordion-button:before {
+  content: "\203A";
+  font-size: 20px;
+  transform: none !important;
+}
+.accordion-item[open] .accordion-button:before {
+  transform: rotate(90deg) !important;
+}
+
+/* Contact form */
+fieldset:disabled {
+  opacity: 0.5;
+}
+.form-style-one select.form-control {
+  appearance: none;
+  cursor: pointer;
+}
+.form-style-one select option {
+  color: white;
+  background: var(--lighter-color);
+}
+.form-style-one .form-group .form-control::placeholder {
+  color: rgba(255, 255, 255, 0.45);
+}
+.form-status:not(:empty) {
+  margin: 25px 0 0;
+  color: var(--primary-color);
+}
+.form-note {
+  margin: 15px 0 0;
+  font-size: 14px;
+}
+
+/* Scroll animations, started by components/Reveal.js */
+.wow-wait {
+  opacity: 0;
+}
+.wow-run {
+  animation: rise 0.8s ease both;
+}
+.wow-run.fadeInLeft {
+  animation-name: from-left;
+}
+.wow-run.fadeInRight {
+  animation-name: from-right;
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    translate: 0 40px;
+  }
+}
+@keyframes from-left {
+  from {
+    opacity: 0;
+    translate: -40px 0;
+  }
+}
+@keyframes from-right {
+  from {
+    opacity: 0;
+    translate: 40px 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

@@ -1,0 +1,17 @@
+# Build output and dependencies
+node_modules/
+.next/
+out/
+
+# Never publish: CV, phone number, rates and other personal notes
+profile/
+
+# Never publish: the purchased theme, kept locally for reference
+noxfolio-template/
+
+# Local settings and logs
+.env*
+.claude/
+*.log
+.DS_Store
+Thumbs.db

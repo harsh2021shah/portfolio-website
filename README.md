@@ -1,0 +1,43 @@
+# Harsh Shah: portfolio website
+
+The source of my personal website. It is a static site built with Next.js and hosted on GitHub Pages.
+
+## Run it locally
+
+You need Node.js 22 or newer.
+
+```bash
+npm install
+npm run dev
+```
+
+Open http://localhost:3000. To create the static files in `out/`, run `npm run build`.
+
+## Change the site
+
+| What | Where |
+| --- | --- |
+| Booking link, contact form key, domain, social links, menu | `lib/site.js` |
+| Services, skills, projects, experience, FAQs | `lib/content.js` |
+| Pages | `app/` |
+| Page sections | `components/` |
+| Style changes | `app/globals.css` |
+| Theme styles | `styles/theme.css` |
+| Photo and screenshots | `public/images/` |
+
+To add a project, add an entry to `projects` in `lib/content.js` and a 1280 x 800 screenshot to `public/images/projects/`. Its page is created on the next build.
+
+**Booking:** set `calendlyUrl` in `lib/site.js`. Until then, the "Book a Call" buttons open the contact page.
+
+**Contact form:** set `web3formsKey` in `lib/site.js`. [Web3Forms](https://web3forms.com) access keys are meant to be public. Until it is set, the form is switched off.
+
+## Publish
+
+Every push to `main` builds and publishes the site through `.github/workflows/deploy.yml`. To set it up once:
+
+1. In the repository settings, open **Pages** and set the source to **GitHub Actions**.
+2. Set the custom domain there. It must match `url` in `lib/site.js` and the name in `public/CNAME`.
+
+## Credits
+
+Design based on the Noxfolio theme by [WebTend](https://webtend.net/). Brand icons from [Simple Icons](https://simpleicons.org/). The theme, photo and product screenshots are not free to reuse.
