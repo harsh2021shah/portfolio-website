@@ -30,7 +30,7 @@ To add a project, add an entry to `projects` in `lib/content.js` and a 1280 x 80
 
 **Resume:** to update it, replace the PDF and keep the same file name. Anyone can download it, so leave out private contact details.
 
-**Booking:** set `calendlyUrl` in `lib/site.js`. Until then, the "Book a Call" buttons open the contact page.
+**Booking:** the "Book a Call" buttons open `calendlyUrl` in `lib/site.js`. If it is empty, they open the contact page.
 
 **Contact form:** set `web3formsKey` in `lib/site.js`. [Web3Forms](https://web3forms.com) access keys are meant to be public. Until it is set, the form is switched off.
 

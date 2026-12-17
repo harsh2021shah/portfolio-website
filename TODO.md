@@ -3,7 +3,6 @@
 ## Before launch
 
 - [ ] Add the Web3Forms access key to `web3formsKey` in `lib/site.js`, then send a test message
-- [ ] Add the Calendly link to `calendlyUrl` in `lib/site.js`
 - [ ] Confirm the theme license allows its styles in a public repository
 - [ ] Set `harsh.societalpro.com` as the custom domain in the Pages settings and turn on Enforce HTTPS
 

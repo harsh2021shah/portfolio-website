@@ -40,6 +40,10 @@ html {
   height: 40px;
   color: white;
 }
+.skill-item .percent {
+  padding-inline: 5px;
+  font-size: 16px;
+}
 .list-style-one li:before,
 .list-style-two li:before {
   content: "✓";
@@ -68,6 +72,22 @@ html {
 .logo-text .icon-svg {
   color: var(--primary-color);
   margin-right: 4px;
+}
+
+/* Side margins. The theme lets its containers reach the screen edges on phones
+   and on 1200px to 1650px laptops. */
+@media (max-width: 575px) {
+  .container {
+    padding-inline: 24px;
+  }
+}
+@media (min-width: 1200px) {
+  .container {
+    max-width: min(1320px, 100% - 120px);
+  }
+  .container.container-1620 {
+    max-width: min(1650px, 100% - 120px);
+  }
 }
 
 /* Header */
