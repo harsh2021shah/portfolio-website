@@ -32,7 +32,7 @@ To add a project, add an entry to `projects` in `lib/content.js` and a 1280 x 80
 
 **Booking:** the "Book a Call" buttons open `calendlyUrl` in `lib/site.js`. If it is empty, they open the contact page.
 
-**Contact form:** set `web3formsKey` in `lib/site.js`. [Web3Forms](https://web3forms.com) access keys are meant to be public. Until it is set, the form is switched off.
+**Contact form:** messages go through [Web3Forms](https://web3forms.com), using `web3formsKey` in `lib/site.js`. Web3Forms access keys are meant to be public. If it is empty, the form is switched off.
 
 ## Publish
 
